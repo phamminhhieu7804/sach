@@ -1,0 +1,303 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Apple Light Mode Design Tokens (Tailwind v4 safe) — Accent: Apple Blue #0071e3.
+ * All reusable component classes live inside @layer components so utility
+ * overrides like pl-10, px-4, py-3, and text-sm always win cleanly.
+ */
+
+:root {
+  color-scheme: light;
+  --apple-bg: #f5f5f7;
+  --apple-surface: #ffffff;
+  --apple-muted: #f2f2f7;
+  --apple-ink: #1d1d1f;
+  --apple-secondary: #6e6e73;
+  --apple-tertiary: #86868b;
+  --apple-line: rgba(0, 0, 0, 0.06);
+  --apple-line-strong: rgba(0, 0, 0, 0.11);
+
+  --apple-accent: #0071e3;
+  --apple-accent-hover: #0066cc;
+  --apple-accent-soft: #ebf5ff;
+  --apple-accent-ring: rgba(0, 113, 227, 0.18);
+
+  --apple-green: #34c759;
+  --apple-green-ink: #1e8e3e;
+  --apple-green-soft: #eefbf1;
+  --apple-amber: #ff9500;
+  --apple-amber-ink: #b86700;
+  --apple-amber-soft: #fff6e6;
+  --apple-red: #ff3b30;
+  --apple-red-ink: #d93025;
+  --apple-red-soft: #fff1f0;
+
+  --hl-yellow-bg: #fef08a;
+  --hl-yellow-border: #ca8a04;
+  --hl-blue-bg: #bfdbfe;
+  --hl-blue-border: #2563eb;
+  --hl-pink-bg: #fbcfe8;
+  --hl-pink-border: #db2777;
+  --hl-ink: #1d1d1f;
+
+  --example-bg: #eff6ff;
+  --example-border: #bfdbfe;
+  --example-accent: #1d4ed8;
+
+  --apple-shadow-card: 0 2px 12px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.045);
+  --apple-shadow-float: 0 12px 32px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.05);
+
+  /* Lucian --ux-* token bridge mapped directly to Apple tokens */
+  --ux-page: var(--apple-bg);
+  --ux-surface: var(--apple-surface);
+  --ux-surface-2: var(--apple-muted);
+  --ux-surface-3: #e5e5ea;
+  --ux-ink: var(--apple-ink);
+  --ux-ink-2: var(--apple-secondary);
+  --ux-ink-3: var(--apple-tertiary);
+  --ux-line: var(--apple-line);
+  --ux-line-2: var(--apple-line-strong);
+  --ux-accent: var(--apple-accent);
+  --ux-accent-2: #3b82f6;
+  --ux-accent-soft: var(--apple-accent-soft);
+  --ux-accent-ink: #ffffff;
+  --ux-mint: var(--apple-green-ink);
+  --ux-warn: var(--apple-amber-ink);
+  --ux-danger: var(--apple-red-ink);
+  --ux-shadow: rgba(0, 0, 0, 0.12);
+  --ux-shadow-strong: rgba(0, 0, 0, 0.24);
+  --ux-grad: linear-gradient(120deg, #0071e3, #3b82f6 60%, #34c759);
+  --ux-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ux-spring: cubic-bezier(0.34, 1.45, 0.64, 1);
+}
+
+.dark {
+  color-scheme: dark;
+  --apple-bg: #000000;
+  --apple-surface: #1c1c1e;
+  --apple-muted: #2c2c2e;
+  --apple-ink: #f5f5f7;
+  --apple-secondary: #aeaeb2;
+  --apple-tertiary: #8e8e93;
+  --apple-line: rgba(255, 255, 255, 0.1);
+  --apple-line-strong: rgba(255, 255, 255, 0.18);
+  --apple-accent-soft: rgba(0, 113, 227, 0.22);
+  --apple-green-soft: rgba(52, 199, 89, 0.16);
+  --apple-green-ink: #5eead4;
+  --apple-amber-soft: rgba(255, 149, 0, 0.16);
+  --apple-amber-ink: #fcd34d;
+  --apple-red-soft: rgba(255, 59, 48, 0.16);
+  --apple-red-ink: #fda4af;
+
+  --hl-yellow-bg: rgba(250, 204, 21, 0.34);
+  --hl-blue-bg: rgba(59, 130, 246, 0.34);
+  --hl-pink-bg: rgba(244, 114, 182, 0.34);
+  --hl-ink: #f5f5f7;
+
+  --example-bg: rgba(37, 99, 235, 0.14);
+  --example-border: rgba(96, 165, 250, 0.28);
+  --example-accent: #93c5fd;
+
+  --apple-shadow-card: 0 2px 12px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --apple-shadow-float: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.12);
+  --ux-surface-3: #3a3a3c;
+  --ux-shadow: rgba(0, 0, 0, 0.5);
+  --ux-shadow-strong: rgba(0, 0, 0, 0.72);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--apple-bg);
+    color: var(--apple-ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    touch-action: manipulation;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background: rgba(0, 113, 227, 0.22);
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--apple-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .apple-card {
+    background-color: var(--apple-surface);
+    border-radius: 20px;
+    box-shadow: var(--apple-shadow-card);
+  }
+
+  .apple-glass {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border-color: var(--apple-line);
+  }
+
+  .dark .apple-glass {
+    background: rgba(28, 28, 30, 0.92);
+  }
+
+  .apple-glass-bar {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(24px) saturate(190%);
+    -webkit-backdrop-filter: blur(24px) saturate(190%);
+    box-shadow: var(--apple-shadow-float);
+  }
+
+  .dark .apple-glass-bar {
+    background: rgba(28, 28, 30, 0.94);
+  }
+
+  .apple-input {
+    width: 100%;
+    background-color: var(--apple-muted);
+    color: var(--apple-ink);
+    border: 1.5px solid transparent;
+    border-radius: 14px;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.9375rem;
+    outline: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .apple-input:focus {
+    background-color: var(--apple-surface);
+    border-color: var(--apple-accent);
+    box-shadow: 0 0 0 3px var(--apple-accent-ring);
+  }
+
+  .apple-btn-primary {
+    background-color: var(--apple-accent);
+    color: #ffffff;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 0.15s ease, transform 0.12s ease, opacity 0.15s ease;
+  }
+
+  .apple-btn-primary:hover:not(:disabled) {
+    background-color: var(--apple-accent-hover);
+  }
+
+  .apple-btn-primary:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .apple-btn-secondary {
+    background-color: var(--apple-muted);
+    color: var(--apple-ink);
+    border-radius: 9999px;
+    font-weight: 600;
+    border: 1px solid var(--apple-line);
+    transition: background-color 0.15s ease, transform 0.12s ease;
+  }
+
+  .apple-btn-secondary:hover:not(:disabled) {
+    background-color: var(--ux-surface-3);
+  }
+
+  .hl-mark {
+    border-radius: 4px;
+    padding: 1px 2px;
+    color: var(--hl-ink);
+    cursor: pointer;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    transition: filter 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .hl-mark[data-color='yellow'] {
+    background-color: var(--hl-yellow-bg);
+    box-shadow: inset 0 -1.5px 0 var(--hl-yellow-border);
+  }
+
+  .hl-mark[data-color='blue'] {
+    background-color: var(--hl-blue-bg);
+    box-shadow: inset 0 -1.5px 0 var(--hl-blue-border);
+  }
+
+  .hl-mark[data-color='pink'] {
+    background-color: var(--hl-pink-bg);
+    box-shadow: inset 0 -1.5px 0 var(--hl-pink-border);
+  }
+
+  .hl-mark:hover {
+    filter: brightness(0.96);
+  }
+
+  .hl-pulse {
+    animation: hlPulse 1.4s ease;
+  }
+}
+
+@keyframes hlPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 113, 227, 0); }
+  30% { box-shadow: 0 0 0 5px rgba(0, 113, 227, 0.3); }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Circular-reveal View Transitions hook for Lucian #219 */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  aside, header, nav, .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+  .apple-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+}

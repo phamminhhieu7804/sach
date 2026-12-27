@@ -1,0 +1,177 @@
+/* Lucian UX/UI Prompt scoped styles — MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/
+ * Elements ported: #008 (Copy button), #014 (Checklist ring), #039 (Sliding pill tabs),
+ * #058 (Reading progress), #139 (Margin notes), #219 (Theme toggle), #220 (Selection tooltip), #435 (Toasts).
+ */
+
+/* #008 Copy button that turns into a check */
+.u008-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--ux-surface-2);
+  border: 1px solid var(--ux-line-2);
+  color: var(--ux-ink);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color 0.28s var(--ux-ease), color 0.28s var(--ux-ease), border-color 0.28s var(--ux-ease), transform 0.35s var(--ux-spring);
+}
+.u008-btn:hover { background: var(--ux-surface-3); }
+.u008-btn:active { transform: scale(0.92); }
+.u008-btn .u008-icon { position: relative; width: 14px; height: 14px; display: inline-grid; place-items: center; }
+.u008-btn .u008-cp,
+.u008-btn .u008-ok {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.22s var(--ux-ease), transform 0.4s var(--ux-spring);
+}
+.u008-btn .u008-ok { opacity: 0; transform: scale(0.4) rotate(-30deg); }
+.u008-btn.is-copied {
+  background: var(--apple-green-soft);
+  border-color: rgba(52, 199, 89, 0.45);
+  color: var(--apple-green-ink);
+}
+.u008-btn.is-copied .u008-cp { opacity: 0; transform: scale(0.4) rotate(30deg); }
+.u008-btn.is-copied .u008-ok { opacity: 1; transform: none; }
+
+/* #039 Sliding pill tabs */
+.u039-tabs {
+  position: relative;
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.055);
+  gap: 2px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dark .u039-tabs { background: rgba(255, 255, 255, 0.1); }
+.u039-tabs::-webkit-scrollbar { display: none; }
+.u039-pill {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  border-radius: 999px;
+  background: var(--ux-surface);
+  box-shadow: 0 2px 8px -2px var(--ux-shadow);
+  transition: transform 0.42s var(--ux-spring), width 0.42s var(--ux-spring);
+  pointer-events: none;
+}
+.u039-tab {
+  position: relative;
+  z-index: 1;
+  border: 0;
+  background: none;
+  padding: 6px 14px;
+  min-height: 34px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ux-ink-2);
+  white-space: nowrap;
+  transition: color 0.25s var(--ux-ease);
+}
+.u039-tab[aria-selected='true'] { color: var(--ux-ink); }
+
+/* #058 Reading-progress top bar + ring */
+.u058-bar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 3px;
+  width: 100%;
+  background: var(--ux-grad);
+  transform-origin: 0 50%;
+  z-index: 60;
+  pointer-events: none;
+}
+.u058-ring circle.fg {
+  transition: stroke-dashoffset 0.45s var(--ux-spring), stroke 0.35s var(--ux-ease);
+}
+
+/* #139 Margin note card */
+.u139-note {
+  background: var(--apple-amber-soft);
+  border-left: 3px solid var(--apple-amber);
+  border-radius: 12px;
+  padding: 10px 13px;
+  animation: u139In 0.22s var(--ux-ease);
+}
+@keyframes u139In {
+  from { opacity: 0.4; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* #219 Sun/Moon rotating icon */
+.u219-tg svg {
+  transition: transform 0.45s var(--ux-spring);
+}
+.u219-tg:active svg { transform: rotate(-28deg) scale(0.92); }
+
+/* #220 Floating selection tooltip */
+.u220-tip {
+  position: fixed;
+  z-index: 65;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 7px;
+  border-radius: 14px;
+  background: #1d1d1f;
+  color: #ffffff;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  transform: translate(-50%, -100%);
+  animation: u220Pop 0.2s var(--ux-spring);
+}
+.dark .u220-tip {
+  background: #2c2c2e;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+@keyframes u220Pop {
+  from { opacity: 0; transform: translate(-50%, calc(-100% + 6px)) scale(0.9); }
+  to { opacity: 1; transform: translate(-50%, -100%) scale(1); }
+}
+
+/* #435 Stacking toast notification */
+.u435-stack {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+  align-items: center;
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .u435-stack { bottom: 86px; }
+}
+.u435-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: #1d1d1f;
+  color: #f5f5f7;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+  animation: u435In 0.28s var(--ux-spring);
+}
+.dark .u435-toast {
+  background: #2c2c2e;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+@keyframes u435In {
+  from { opacity: 0; transform: translateY(14px) scale(0.94); }
+  to { opacity: 1; transform: none; }
+}
