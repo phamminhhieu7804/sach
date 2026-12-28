@@ -40,7 +40,7 @@ export function exportHighlightsMarkdown(
   entries: HighlightEntry[],
   lessonLookup: Record<string, LessonData>,
 ): string {
-  const lines = ['# Sổ tay đánh dấu và ghi chú — Tư Duy Studio', ''];
+  const lines = ['# Sổ tay đánh dấu và ghi chú, Tư Duy Studio', ''];
   if (!entries.length) {
     lines.push('Chưa có ghi chú nào được lưu.');
     return lines.join('\n');

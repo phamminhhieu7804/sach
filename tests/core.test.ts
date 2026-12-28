@@ -62,6 +62,17 @@ describe('complete 5-book library integrity', () => {
     expect(buildUnifiedGlossary(books)).toHaveLength(215);
   });
 
+  it('keeps Theory before Examples across all 5 books', () => {
+    const firstEx = (blocks: { type: string }[]) => blocks.findIndex((b) => b.type === 'examples');
+    const firstF = (blocks: { type: string }[]) => blocks.findIndex((b) => b.type === 'formula');
+    for (const l of [...ALL_LESSONS, ...books.econ!.lessons, ...books.mba!.lessons, ...books.money!.lessons, ...books.mkt!.lessons]) {
+      const ei = firstEx(l.blocks);
+      const fi = firstF(l.blocks);
+      if (ei > -1) expect(ei, `examples should not lead ${l.id}`).toBeGreaterThan(0);
+      if (ei > -1 && fi > -1) expect(fi, `formula should follow examples in ${l.id}`).toBeGreaterThan(ei);
+    }
+  });
+
   it('supports skim mode filtering on Economy and MBA chapters', () => {
     const ch2 = books.econ!.lessons.find((l) => l.id === 'ec-ch-2')!;
     const skim = filterBlocksByReadMode(ch2.blocks, 'skim');

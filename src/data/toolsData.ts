@@ -97,7 +97,7 @@ export const AI_PROMPTS: PromptItem[] = [
     body: 'Tôi đang chuẩn bị theo bản 1 trang 9 mục sau: [dán 9 mục đã điền]. Đóng vai cố vấn phản biện, không khen xã giao: chỉ chỗ lệch giữa nhóm người nghe và kiểu mở bài; ý mục 4 còn là giả định nhưng viết như sự thật; ý mục 5 trùng nhau hoặc thiếu bằng chứng; kiểm tra mục 8 đã lường trước nỗi lo người giữ tiền chưa; gọt lại 1 câu thông điệp chính nếu còn mơ hồ.',
   },
   {
-    id: 'p5-2', code: 'CÂU LỆNH 5.2', moduleId: 'm5', title: 'Chấm tổng duyệt theo bảng 100 điểm bản 2.2',
+    id: 'p5-2', code: 'CÂU LỆNH 5.2', moduleId: 'm5', title: 'Chấm tổng duyệt theo bảng 100 điểm bản 3.0',
     body: 'Chấm bài trình bày theo bảng 100 điểm: [dán bản chép lời, ghi chú dáng đứng, trang chiếu và hỏi đáp]. Điểm tối đa: Tâm lý và kết nối 15; Cấu trúc và hoàn cảnh 20; Bằng chứng và đánh đổi 20; Diễn giải đúng độ sâu 15; Giọng nói và cử chỉ 15; Hỏi đáp và ngắt lời 15. Thiếu dữ liệu hình hoặc âm thanh thì ghi chưa đủ dữ liệu ở mục tương ứng, tuyệt đối không đoán mò. Trả bảng điểm kèm dẫn chứng và 2 ưu tiên luyện tiếp.',
   },
 ];

@@ -45,8 +45,8 @@ export function EconToolsView({
           value={tab}
           onChange={onTabChange}
           options={[
-            { id: 'rules', label: `10 quy luật vàng` },
-            { id: 'news', label: `7 câu bắt bài tin` },
+            { id: 'rules', label: `10 quy luật cơ bản` },
+            { id: 'news', label: `7 câu kiểm tra tin` },
             { id: 'quizzes', label: `16 tình huống (${revealedQuizzes.length}/16)` },
           ]}
         />
@@ -74,7 +74,7 @@ export function EconToolsView({
             <div className="rounded-[16px] border-l-[4px] border-[#0f766e] bg-[var(--apple-green-soft)] p-4 text-[14px] font-semibold leading-relaxed text-[#0f2d4a] dark:text-[#f5f5f7]">
               <div className="mb-1 flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-[0.03em] text-[#0f766e] dark:text-[#5eead4]">
                 <Lightbulb className="h-4 w-4" />
-                <span>Công thức nhớ nhanh 1 dòng</span>
+                <span>Ý chính cần nhớ</span>
               </div>
               {econData.newsOneLiner}
             </div>

@@ -87,7 +87,7 @@ export function BlockRenderer({ block, highlights, onEditHighlight }: Props) {
           <Zap className="mt-0.5 h-4 w-4 shrink-0 text-[#0f766e] dark:text-[#5eead4]" strokeWidth={2.2} />
           <span>
             <span className="mr-1.5 text-[11.5px] font-bold uppercase tracking-[0.03em] text-[#0f766e] dark:text-[#5eead4]">
-              Chốt nhanh 1 câu:
+              Ý chính:
             </span>
             <HighlightedText text={block.text} highlights={blockHls} onEditHighlight={onEditHighlight} />
           </span>

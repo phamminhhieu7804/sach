@@ -152,7 +152,7 @@ export function BookshelfView({
                 ) : (
                   <div className="flex items-center gap-2 text-[14px] font-bold text-white">
                     <BookOpen className="h-4 w-4" />
-                    <span>17 bài đọc ngược · 7 sơ đồ</span>
+                    <span>17 bài · 7 sơ đồ</span>
                   </div>
                 )}
               </div>

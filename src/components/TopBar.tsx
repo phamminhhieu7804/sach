@@ -79,7 +79,7 @@ export function TopBar({
                 : 'text-[var(--apple-secondary)]'
             }`}
           >
-            Lướt
+            Tóm tắt
           </button>
           <button
             type="button"
@@ -91,7 +91,7 @@ export function TopBar({
                 : 'text-[var(--apple-secondary)]'
             }`}
           >
-            Đủ
+            Đầy đủ
           </button>
         </div>
       )}

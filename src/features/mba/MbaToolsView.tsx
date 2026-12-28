@@ -149,7 +149,7 @@ export function MbaToolsView({ tab, onTabChange, data }: Props) {
                 <th className="px-3.5 py-2.5">Mảng</th>
                 <th className="px-3.5 py-2.5">Chỉ tiêu</th>
                 <th className="px-3.5 py-2.5">Công thức</th>
-                <th className="px-3.5 py-2.5">Hiểu 1 dòng</th>
+                <th className="px-3.5 py-2.5">Giải thích ngắn</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[var(--apple-line)]">

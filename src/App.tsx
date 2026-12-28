@@ -87,7 +87,7 @@ export function App() {
     if (route.kind === 'econ-tools') return 'Kinh tế học · Quy luật & Tình huống';
     if (route.kind === 'mba-tools') return 'MBA · Máy tính & Công thức';
     if (route.kind === 'money-tools') return 'Tâm lý tiền · Chia lương & Test';
-    if (route.kind === 'mkt-tools') return 'Marketing · Case 25k & Tờ dán bàn';
+    if (route.kind === 'mkt-tools') return 'Marketing · Case 25k & Tóm tắt';
     if (route.kind === 'practice') return 'Tư duy · Lộ trình & Công cụ';
     if (route.kind === 'prompts') return `Tư duy · ${AI_PROMPTS.length} câu lệnh AI`;
     if (route.kind === 'glossary') return 'Từ điển hợp nhất';

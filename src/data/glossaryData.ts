@@ -19,11 +19,11 @@ export const GLOSSARY_TERMS: GlossaryItem[] = [
 ];
 
 export const V2_CHANGELOG: Array<[string, string, string]> = [
-  ['Thứ tự đọc mỗi bài', 'Đi từ lý thuyết dài xuống ví dụ, dễ gây nản', 'Đảo ngược toàn bộ 17 bài: ví dụ vui màu xanh trước, chốt nhanh 1 câu, hình sơ đồ rồi mới tới bảng chi tiết'],
-  ['Hình ảnh trực quan', 'Hoàn toàn bằng chữ và bảng, khó hình dung', 'Thêm 7 sơ đồ tiếng Việt nét cao: thang 6 bậc, cây doanh thu, 5 câu Tại sao, lập luận 4 bước, kim tự tháp, 5 phần và kể chuyện 60 giây'],
-  ['Ngôn ngữ và từ khó', 'Còn từ tiếng Anh và lối nói hơi hàn lâm', 'Gọt sạch từ ngoại và từ nặng tính sách vở; giữ 15 mục từ điển dễ hiểu'],
-  ['Mục suy luận Bài 2.3', 'Nhắc lướt vài dòng cuối, thiếu ví dụ dùng', 'Mở rộng bảng 4 dòng kèm ví dụ đời thường và cảnh báo cho 3 kiểu suy luận cộng tỷ lệ chung'],
-  ['An toàn tâm lý Phần 1', 'Chưa nêu giới hạn cho mức lo âu kéo dài', 'Thêm khung đỏ ranh giới an toàn và vạch cảnh báo trên hình thang 6 bậc nếu lo âu kẹt 8 đến 10 trên 10 nhiều tuần'],
-  ['Phòng họp và AI giọng', 'Thiếu ngắt lời, đọc vị, kể chuyện và thoại AI', 'Bổ sung Bài 4.3, 4.6, 4.7 và hướng dẫn luyện nói bằng giọng kèm 17 câu lệnh AI'],
-  ['Bản chuẩn bị và đo lường', 'Mới có 8 mục, thiếu vận động trước họp', 'Mở rộng bản chuẩn bị lên 9 mục, giữ đủ lộ trình 12 tuần và bảng chấm 100 điểm'],
+  ['Thứ tự đọc mỗi bài', 'Đảo ví dụ lên trước lý thuyết', 'Đưa lý thuyết lên đầu ở toàn bộ 5 cuốn: Lý thuyết, sơ đồ minh họa, ví dụ thực tế rồi ý chính và bài tập'],
+  ['Ví dụ sách Tư duy', 'Một số ẩn dụ gây khó hiểu', 'Viết lại toàn bộ ví dụ bằng tình huống công việc và đời sống cụ thể, câu chữ trực tiếp'],
+  ['Biên tập văn phong', 'Còn nhiều nhãn rập khuôn và từ phóng đại', 'Loại bỏ các nhãn khuôn mẫu, sửa dấu gạch dài và câu chữ sáo rỗng theo hướng rõ ràng, tự nhiên'],
+  ['Tên gọi và chế độ đọc', 'Còn biệt danh và nhãn đọc lướt', 'Đổi sang Nguyên lý Marketing, Ý chính và chế độ Tóm tắt hoặc Đầy đủ'],
+  ['An toàn tâm lý Phần 1', 'Chưa nêu giới hạn cho mức lo âu kéo dài', 'Thêm lưu ý tìm chuyên gia tâm lý nếu lo âu luôn ở mức 8 đến 10 trên 10 nhiều tuần'],
+  ['Phòng họp và AI giọng', 'Thiếu tình huống bị ngắt lời và kể chuyện', 'Giữ đủ 17 bài và 17 câu lệnh luyện nói bằng giọng cùng AI'],
+  ['Bản chuẩn bị và đo lường', 'Mới có 8 mục, thiếu trao đổi trước họp', 'Mở rộng bản chuẩn bị lên 9 mục, giữ đủ lộ trình 12 tuần và bảng chấm 100 điểm'],
 ];

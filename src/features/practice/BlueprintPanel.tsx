@@ -12,7 +12,7 @@ interface Props {
 const FIELDS: Array<{ key: keyof BlueprintData; title: string; hint: string }> = [
   { key: 'context', title: '1. Bối cảnh và hình thức', hint: 'Trực tiếp hay trực tuyến? Thời lượng bao nhiêu phút? Chia sẻ, thuyết phục hay xin quyết định?' },
   { key: 'audience', title: '2. Ba nhóm người nghe', hint: 'Ủng hộ, trung lập hay phản biện giữ tiền? Lo ngại lớn nhất của họ là gì?' },
-  { key: 'coreMessage', title: '3. Thông điệp chính 1 câu', hint: 'Ngày mai họ chỉ nhớ đúng 1 câu, câu đó là gì? Mở thẳng, dẫn dắt hay câu thu hút?' },
+  { key: 'coreMessage', title: '3. Thông điệp chính', hint: 'Nếu ngày mai họ chỉ nhớ 1 câu, câu đó là gì? Mở thẳng, dẫn dắt hay câu hỏi gợi mở?' },
   { key: 'evidence', title: '4. Sự thật và giả định', hint: 'Sự thật đã đo kèm nguồn, ngày và giả định còn cần kiểm tra.' },
   { key: 'points', title: '5. Thân bài tối đa 3 ý', hint: 'Ý 1 kèm bằng chứng | Ý 2 kèm bằng chứng | Ý 3 kèm bằng chứng' },
   { key: 'story', title: '6. Câu chuyện 60 giây', hint: 'Bối cảnh, Trở ngại, Bước ngoặt, Bài học nối sang đề xuất.' },

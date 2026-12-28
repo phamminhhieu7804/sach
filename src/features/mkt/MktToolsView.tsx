@@ -19,9 +19,9 @@ export function MktToolsView({ tab, onTabChange, data }: Props) {
     <div className="mx-auto max-w-[920px] px-4 py-6 pb-28 md:px-8 md:pb-14">
       <div className="mb-4">
         <span className="block text-[11px] font-bold uppercase tracking-[0.05em] text-[var(--apple-accent)]">
-          Nguyên lý Marketing Bơm Muối · Kotler &amp; Armstrong 2026
+          Nguyên lý Marketing · Kotler &amp; Armstrong 2026
         </span>
-        <h1 className="text-[24px] font-bold tracking-tight">Case xe cà phê muối và tờ dán bàn 1 trang</h1>
+        <h1 className="text-[24px] font-bold tracking-tight">Case xe cà phê muối và bảng tóm tắt 8 chương</h1>
       </div>
 
       <div className="mb-5">
@@ -31,7 +31,7 @@ export function MktToolsView({ tab, onTabChange, data }: Props) {
           onChange={onTabChange}
           options={[
             { id: 'cafe', label: 'Case cà phê muối 25k' },
-            { id: 'cheat', label: 'Tờ dán bàn 8 chương' },
+            { id: 'cheat', label: 'Tóm tắt 8 chương' },
           ]}
         />
       </div>
@@ -62,7 +62,7 @@ export function MktToolsView({ tab, onTabChange, data }: Props) {
                 <tr>
                   <th className="px-3.5 py-2.5">Chương</th>
                   <th className="px-3.5 py-2.5">Khung cốt lõi</th>
-                  <th className="px-3.5 py-2.5">Câu chốt nhói tim</th>
+                  <th className="px-3.5 py-2.5">Ý chính</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[var(--apple-line)]">
@@ -80,7 +80,7 @@ export function MktToolsView({ tab, onTabChange, data }: Props) {
             <div className="rounded-[16px] border-l-[4px] border-[#0f766e] bg-[var(--apple-green-soft)] p-4 text-[13.5px] leading-relaxed whitespace-pre-line text-[#0f2d4a] dark:text-[#f5f5f7]">
               <div className="mb-1 flex items-center gap-1.5 font-bold text-[#0f766e] dark:text-[#5eead4]">
                 <FileCheck className="h-4 w-4" />
-                <span>5 câu tự cứu trước khi đổ tiền bán hàng</span>
+                <span>5 câu kiểm tra trước khi đổ tiền bán hàng</span>
               </div>
               {data.rescue5}
             </div>

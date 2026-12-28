@@ -100,7 +100,7 @@ export function Sidebar({
       return (
         <button type="button" onClick={() => go({ kind: 'mkt-tools', tab: 'cafe' })} className={navClass(route.kind === 'mkt-tools')}>
           <Coffee className="h-4 w-4 shrink-0" strokeWidth={1.8} />
-          <span className="truncate">Case 25k &amp; Tờ dán bàn</span>
+          <span className="truncate">Case 25k &amp; Tóm tắt</span>
         </button>
       );
     }

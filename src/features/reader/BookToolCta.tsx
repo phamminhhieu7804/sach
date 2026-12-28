@@ -13,7 +13,7 @@ export function BookToolCta({ bookId, onNavigate }: Props) {
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-[16px] bg-[var(--apple-muted)] p-4">
         <div className="text-[13px]">
           <strong className="block">Luyện nhớ sâu hơn sau chương này</strong>
-          <span className="text-[var(--apple-secondary)]">10 quy luật vàng, 7 câu bắt bài tin tức và 16 tình huống có đáp án.</span>
+          <span className="text-[var(--apple-secondary)]">10 quy luật cơ bản, 7 câu hỏi kiểm tra tin tức và 16 tình huống có đáp án.</span>
         </div>
         <button
           type="button"
@@ -49,7 +49,7 @@ export function BookToolCta({ bookId, onNavigate }: Props) {
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-[16px] bg-[var(--apple-muted)] p-4">
         <div className="text-[13px]">
           <strong className="block">Áp dụng thẳng vào ví tiền cá nhân</strong>
-          <span className="text-[var(--apple-secondary)]">Máy chia lương, bài tự chấm 10 dấu hiệu ngủ ngon và 6 bẫy cảm xúc.</span>
+          <span className="text-[var(--apple-secondary)]">Máy chia lương, bài tự chấm 10 dấu hiệu ổn định và 6 bẫy cảm xúc.</span>
         </div>
         <button
           type="button"
@@ -67,7 +67,7 @@ export function BookToolCta({ bookId, onNavigate }: Props) {
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-[16px] bg-[var(--apple-muted)] p-4">
         <div className="text-[13px]">
           <strong className="block">Xem cả 8 chương ghép lại thành 1 quán</strong>
-          <span className="text-[var(--apple-secondary)]">Case xe cà phê muối 25k và tờ dán bàn 8 chương kèm 5 câu tự cứu.</span>
+          <span className="text-[var(--apple-secondary)]">Case xe cà phê muối 25k và bảng tóm tắt 8 chương kèm 5 câu kiểm tra.</span>
         </div>
         <button
           type="button"

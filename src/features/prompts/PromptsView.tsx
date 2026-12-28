@@ -26,7 +26,7 @@ export function PromptsView({ onToast }: Props) {
       <div className="mb-3.5 rounded-[16px] border-l-[3px] border-[#0071e3] bg-[var(--apple-accent-soft)] p-4 text-[13px] leading-relaxed">
         <div className="mb-1.5 flex items-center gap-2 font-bold text-[var(--apple-accent)]">
           <Mic className="h-4 w-4 shrink-0" />
-          <span>Biến AI thành người luyện tập bằng giọng nói cho người ngại đọc</span>
+          <span>Luyện nói trực tiếp bằng giọng với AI</span>
         </div>
         <ol className="space-y-1 text-[var(--apple-ink)]">
           <li><strong>Bước 1, dán câu lệnh trước:</strong> Mở ứng dụng AI trên điện thoại, sao chép 1 câu lệnh bên dưới và điền bối cảnh của bạn.</li>

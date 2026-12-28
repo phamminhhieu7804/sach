@@ -23,7 +23,7 @@ export const MODULES: ModuleMeta[] = [
     id: 'm3',
     label: 'Phần 3 · Diễn giải',
     shortLabel: 'Diễn giải',
-    title: 'Nói đúng trọng tâm và biến chuyện khó thành đơn giản',
+    title: 'Nói đúng trọng tâm và diễn giải dễ hiểu',
     subtitle: 'Nhìn hình kim tự tháp chọn thứ tự nói, nắm chắc 3 công thức ngắn và chỉnh độ sâu đúng người nghe.',
     weeks: 'Tuần 6 đến 8',
     icon: 'layers',
@@ -32,8 +32,8 @@ export const MODULES: ModuleMeta[] = [
     id: 'm4',
     label: 'Phần 4 · Trình bày',
     shortLabel: 'Trình bày',
-    title: 'Thuyết trình thực chiến và làm chủ phòng họp',
-    subtitle: 'Khung 5 phần giới thiệu ý tưởng, kể chuyện 60 giây, đọc vị không khí phòng họp, ngắt lời và ứng biến 30 giây.',
+    title: 'Thuyết trình và làm chủ phòng họp',
+    subtitle: 'Khung 5 phần giới thiệu ý tưởng, kể chuyện 60 giây, quan sát phòng họp, ngắt lời và ứng biến 30 giây.',
     weeks: 'Tuần 7 đến 11',
     icon: 'mic',
   },
@@ -51,7 +51,7 @@ export const ROADMAP_WEEKS: WeekEntry[] = [
   { week: 9, focus: 'Trang chiếu, vận động trước họp', activities: 'Điền bản chuẩn bị 1 trang 9 mục; làm 6 đến 8 trang chiếu đủ nguồn; hỏi trước nỗi lo người duyệt.', rung: 'Chuẩn bị 5', deliverable: 'Bản chuẩn bị, bộ trang chiếu, video dự phòng 45 giây.' },
   { week: 10, focus: 'Giọng nói, đọc vị phòng họp', activities: 'Quay bài 5 đến 7 phút cả trực tiếp lẫn qua màn hình; xem 3 lượt; tập đọc vị khi phòng chùng xuống.', rung: 'Bậc 5', deliverable: 'Từ thừa mỗi phút giảm 60 đến 70% so với tuần 1.' },
   { week: 11, focus: 'Ngắt lời và hỏi đáp áp lực cao', activities: 'Soạn 10 câu khó; luyện bằng thoại AI để bị cắt ngang phút thứ 2 và ép cam kết chỉ tiêu.', rung: 'Bậc 6', deliverable: 'Đáp trọn 10 câu bình tĩnh, không bịa số.' },
-  { week: 12, focus: 'Tổng duyệt thực chiến', activities: 'Trình bày ý tưởng thật 7 đến 10 phút kèm hỏi đáp; Mốc góp ý 3 nhờ người nghe chấm bảng 100 điểm.', rung: 'Bậc 5 đến 6', deliverable: 'Đạt từ 75 trên 100 điểm; so lại tuần 12 với tuần 1.' },
+  { week: 12, focus: 'Tổng duyệt', activities: 'Trình bày ý tưởng thật 7 đến 10 phút kèm hỏi đáp; Mốc góp ý 3 nhờ người nghe chấm bảng 100 điểm.', rung: 'Bậc 5 đến 6', deliverable: 'Đạt từ 75 trên 100 điểm; so lại tuần 12 với tuần 1.' },
 ];
 
 export const DEFAULT_SUDS: SudsRecord[] = [

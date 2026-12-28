@@ -44,7 +44,7 @@ export function MoneyToolsView({
     ? 'Đang có nhiều điểm hỏng đơn lẻ, hãy ưu tiên lập quỹ dự phòng trước.'
     : score <= 7
       ? 'Nền ổn định, chỉ cần dọn thêm vài bẫy tiêu tiền cảm xúc.'
-      : 'Rất vững vàng, dễ ngủ ngon ngay cả khi thị trường rung lắc.';
+      : 'Rất vững vàng và ổn định tài chính ngay cả khi thị trường biến động.';
 
   return (
     <div className="mx-auto max-w-[920px] px-4 py-6 pb-28 md:px-8 md:pb-14">
@@ -134,7 +134,7 @@ export function MoneyToolsView({
           <div className="apple-card flex flex-wrap items-center justify-between gap-3 p-4">
             <div>
               <div className="text-[13px] font-bold text-[var(--apple-accent)] tabular-nums">
-                Điểm ngủ ngon vì tiền: {score}/10
+                Điểm ổn định tài chính: {score}/10
               </div>
               <p className="mt-0.5 text-[13.5px] text-[var(--apple-secondary)]">{diag}</p>
             </div>
@@ -178,7 +178,7 @@ export function MoneyToolsView({
             ))}
           </div>
           <div className="apple-card p-5">
-            <h2 className="mb-3 text-[16px] font-bold">10 quy tắc vàng từ sách gốc</h2>
+            <h2 className="mb-3 text-[16px] font-bold">10 quy tắc cơ bản từ sách gốc</h2>
             <div className="divide-y divide-[var(--apple-line)] text-[13.5px]">
               {data.tenRules.map((r, i) => (
                 <div key={i} className="grid gap-1 py-2.5 sm:grid-cols-[200px_1fr]">
@@ -206,7 +206,7 @@ export function MoneyToolsView({
                       onClick={() => onToggleReveal(qp.id)}
                       className="apple-btn-secondary mt-3 inline-flex min-h-[38px] items-center gap-1.5 px-3.5 text-[12.5px]"
                     >
-                      <span>{open ? 'Ẩn đáp án & bóc bẫy' : 'Xem đáp án & bóc bẫy'}</span>
+                      <span>{open ? 'Ẩn đáp án và phân tích' : 'Xem đáp án và phân tích'}</span>
                       <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
                     </button>
                     {open && (

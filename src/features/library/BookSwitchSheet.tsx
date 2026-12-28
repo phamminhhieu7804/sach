@@ -87,14 +87,14 @@ export function BookSwitchSheet({
 
         <div className="mt-4 flex items-center justify-between gap-3 rounded-[16px] bg-[var(--apple-muted)] px-3.5 py-3">
           <div>
-            <div className="text-[13px] font-bold">Chế độ Lướt nhanh</div>
-            <div className="text-[11.5px] text-[var(--apple-secondary)]">Chỉ hiện câu chốt, hình và ví dụ vui</div>
+            <div className="text-[13px] font-bold">Chế độ Tóm tắt</div>
+            <div className="text-[11.5px] text-[var(--apple-secondary)]">Chỉ hiện ý chính, sơ đồ và ví dụ</div>
           </div>
           <button
             type="button"
             role="switch"
             aria-checked={readMode === 'skim'}
-            aria-label="Bật tắt chế độ Lướt nhanh"
+            aria-label="Bật tắt chế độ Tóm tắt"
             onClick={() => onToggleReadMode(readMode === 'skim' ? 'full' : 'skim')}
             className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${
               readMode === 'skim' ? 'bg-[#34c759]' : 'bg-black/20 dark:bg-white/25'

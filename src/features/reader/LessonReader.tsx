@@ -97,7 +97,7 @@ export function LessonReader({
               {bookTitle} · {lesson.code}
             </span>
             <span className="text-[var(--apple-secondary)] tabular-nums">
-              · {readMode === 'skim' ? Math.max(1, lesson.readMinutes - 1) : lesson.readMinutes} phút {readMode === 'skim' ? 'lướt' : 'đọc'}
+              · {readMode === 'skim' ? Math.max(1, lesson.readMinutes - 1) : lesson.readMinutes} phút {readMode === 'skim' ? 'tóm tắt' : 'đọc'}
             </span>
           </div>
 
